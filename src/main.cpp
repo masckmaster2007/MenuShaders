@@ -724,8 +724,8 @@ class $modify(GJGarageLayer) {
 
 #include <Geode/modify/LeaderboardsLayer.hpp>
 class $modify(LeaderboardsLayer) {
-    bool init(LeaderboardState p0) {
-        if (!LeaderboardsLayer::init(p0))
+    bool init(LeaderboardType p0, LeaderboardStat p1) {
+        if (!LeaderboardsLayer::init(p0, p1))
             return false;
         if (!ShaderNode::tryReplaceBackgroundInLayer(this, "leaderboards"))
             return true;

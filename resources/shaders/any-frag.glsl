@@ -1,6 +1,3 @@
-/*
-    Shader used in DindeGDPS, why the fuck am I doing a stupid mod port? So that I don't have to do random stuff idk wthhhh
-*/
 uniform vec2 center; 
 uniform vec2 resolution;
 uniform float time;
